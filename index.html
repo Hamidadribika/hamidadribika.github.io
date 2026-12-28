@@ -1,0 +1,950 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hamida Dribika | Data Analyst & BI Professional</title>
+
+  <meta name="description" content="Hamida Dribika's professional portfolio in data analytics, business intelligence and information management.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    :root {
+      --navy: #142B49;
+      --blue: #245B83;
+      --light-blue: #EAF1F7;
+      --ink: #263445;
+      --muted: #64748B;
+      --background: #F7F9FC;
+      --white: #FFFFFF;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--ink);
+      background: var(--background);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -1px;
+    }
+
+    .brand span {
+      color: #4B88B5;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 27px;
+      align-items: center;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-links .contact-link {
+      background: var(--navy);
+      color: white;
+      padding: 10px 17px;
+      border-radius: 6px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: none;
+      color: var(--navy);
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 100px 0 95px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      color: #A9C9E5;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      margin-bottom: 17px;
+    }
+
+    .hero h2 {
+      color: #D1E0EF;
+      font-size: clamp(18px, 3vw, 24px);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .hero-description {
+      color: #C0CFDF;
+      max-width: 680px;
+      margin-bottom: 30px;
+      font-size: 15px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 21px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13px;
+      margin-right: 10px;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: white;
+      color: var(--navy);
+    }
+
+    .button-outline {
+      border: 1px solid #8FA8C2;
+      color: white;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .social-links {
+      margin-top: 32px;
+      display: flex;
+      gap: 22px;
+      font-size: 19px;
+      color: #D1E0EF;
+    }
+
+    .social-links a:hover {
+      color: white;
+    }
+
+    /* General sections */
+
+    section {
+      padding: 78px 0;
+      scroll-margin-top: 75px;
+    }
+
+    .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .section-label {
+      color: var(--blue);
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 31px;
+      margin-top: 5px;
+      letter-spacing: -0.8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 7px;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .about-text p {
+      color: #526174;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .highlight-card {
+      background: white;
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .highlight-card h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-item {
+      display: flex;
+      gap: 12px;
+      margin: 14px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .highlight-item i {
+      color: var(--blue);
+      margin-top: 5px;
+    }
+
+    /* Skills */
+
+    #skills {
+      background: white;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .skill-card {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 24px;
+      transition: 0.2s;
+    }
+
+    .skill-card:hover {
+      border-color: #9AB8D2;
+      transform: translateY(-3px);
+    }
+
+    .skill-icon {
+      font-size: 24px;
+      color: var(--blue);
+      margin-bottom: 14px;
+    }
+
+    .skill-card h3 {
+      font-size: 16px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Experience */
+
+    .timeline {
+      border-left: 2px solid #CBD9E7;
+      margin-left: 8px;
+      padding-left: 28px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 35px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -36px;
+      top: 8px;
+      width: 13px;
+      height: 13px;
+      background: var(--blue);
+      border: 3px solid var(--background);
+      border-radius: 50%;
+    }
+
+    .timeline-item h3 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .timeline-meta {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 600;
+      margin: 4px 0 9px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 750px;
+    }
+
+    /* Projects */
+
+    #projects {
+      background: white;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 25px;
+      background: white;
+      transition: 0.2s;
+    }
+
+    .project-card:hover {
+      border-color: #9AB8D2;
+      transform: translateY(-3px);
+    }
+
+    .project-number {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      color: #7295B3;
+      font-weight: 800;
+    }
+
+    .project-card h3 {
+      color: var(--navy);
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: var(--light-blue);
+      color: var(--blue);
+      font-size: 11px;
+      padding: 5px 9px;
+      border-radius: 4px;
+      margin: 3px 3px 0 0;
+    }
+
+    .project-status {
+      display: inline-block;
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Education */
+
+    .education-card {
+      background: white;
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+
+    .education-card h3 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    /* Contact */
+
+    #contact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    #contact .section-label {
+      color: #A9C9E5;
+    }
+
+    #contact h2 {
+      color: white;
+    }
+
+    #contact p {
+      color: #C0CFDF;
+      max-width: 580px;
+      margin: 12px auto 25px;
+      font-size: 14px;
+    }
+
+    #contact .button {
+      background: white;
+      color: var(--navy);
+    }
+
+    /* Footer */
+
+    footer {
+      background: #0E2037;
+      color: #A9B9CA;
+      text-align: center;
+      padding: 22px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .about-grid,
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 58px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="#home" class="brand">HD<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="contact-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-content">
+
+      <div class="eyebrow">
+        Data Analytics · Business Intelligence · Information Management
+      </div>
+
+      <h1>Hamida Dribika</h1>
+
+      <h2>Turning data into meaningful insights and better decisions.</h2>
+
+      <p class="hero-description">
+        Management Information Systems graduate with 4+ years of
+        experience in data analysis, visualization and information
+        management within the humanitarian sector. Passionate about
+        using data and technology to improve processes and support
+        evidence-based decision-making.
+      </p>
+
+      <a href="#projects" class="button button-primary">
+        Explore My Projects <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <a href="#contact" class="button button-outline">
+        Get in Touch
+      </a>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/hamidadribika"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com/hamidadribika"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="mailto:hamidadribika@gmail.com"
+           aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">Introduction</span>
+          <h2>About Me</h2>
+          <p>My background, professional interests and approach to data.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-text">
+            <p>
+              I am a Management Information Systems graduate with
+              professional experience in humanitarian data analysis,
+              data visualization and information management.
+            </p>
+
+            <p>
+              Through my work with the International Organization
+              for Migration (IOM), I have developed experience
+              supporting data collection, managing and validating
+              datasets, analyzing information and developing
+              visualizations that support operational decision-making.
+            </p>
+
+            <p>
+              I enjoy finding practical ways to improve data
+              workflows, automate repetitive processes and make
+              complex information easier to understand.
+            </p>
+
+            <p>
+              My interests extend across data analytics, business
+              intelligence, technology and the use of data for
+              meaningful social impact.
+            </p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>Professional Focus</h3>
+
+            <div class="highlight-item">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Data analysis and visualization</span>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fa-solid fa-database"></i>
+              <span>Data management and quality assurance</span>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fa-solid fa-chart-pie"></i>
+              <span>Business intelligence and reporting</span>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fa-solid fa-gears"></i>
+              <span>Workflow automation and optimization</span>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fa-solid fa-globe"></i>
+              <span>Humanitarian data and social impact</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">Capabilities</span>
+          <h2>Technical Skills</h2>
+          <p>Tools and technologies I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-solid fa-file-excel"></i>
+            </div>
+            <h3>Excel & Data Processing</h3>
+            <p>Advanced Excel, Power Query, data cleaning and VBA.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>SQL & Databases</h3>
+            <p>SQL querying, relational databases and data exploration.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h3>Python</h3>
+            <p>Python fundamentals and data analysis.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-solid fa-chart-column"></i>
+            </div>
+            <h3>Power BI</h3>
+            <p>Interactive dashboards, data modeling and DAX.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3>KoboToolbox & XLSForm</h3>
+            <p>Digital questionnaire design and data collection support.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+            <h3>Process Improvement</h3>
+            <p>Workflow optimization, validation and task automation.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">Career Journey</span>
+          <h2>Professional Experience</h2>
+          <p>Experience across humanitarian data, technology and financial services.</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <h3>Data Analysis Assistant</h3>
+            <div class="timeline-meta">
+              International Organization for Migration (IOM) ·
+              December 2024 – Present
+            </div>
+            <p>
+              Supporting data analysis, data quality assurance,
+              information management and visualization activities
+              within the Displacement Tracking Matrix (DTM).
+              Contributing to workflow improvements and automation
+              initiatives.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Data Visualization Assistant</h3>
+            <div class="timeline-meta">
+              International Organization for Migration (IOM) ·
+              August 2022 – November 2024
+            </div>
+            <p>
+              Supported data visualization, reporting and the
+              transformation of field data into accessible
+              information products.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Electronic Services Associate</h3>
+            <div class="timeline-meta">
+              First Gulf Libyan Bank · July 2021 – July 2022
+            </div>
+            <p>
+              Worked with electronic banking services, core banking
+              systems, service management and reporting tools.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Full Stack Web Development Intern</h3>
+            <div class="timeline-meta">
+              Codi Tech · September 2020 – February 2021
+            </div>
+            <p>
+              Gained practical experience in web development,
+              databases and software development technologies.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Data Science Intern</h3>
+            <div class="timeline-meta">
+              ArabiaGIS · March 2020 – September 2020
+            </div>
+            <p>
+              Worked on data science projects involving Python,
+              machine learning and data analysis.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">Selected Work</span>
+          <h2>Projects & Portfolio</h2>
+          <p>
+            Practical demonstrations of analytical thinking,
+            technical skills and problem-solving.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <span class="project-number">PROJECT 01</span>
+            <h3>SQL & Data Analysis</h3>
+            <p>
+              Data exploration, querying and extracting meaningful
+              insights from structured datasets.
+            </p>
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Data Analysis</span>
+            <div class="project-status">
+              <i class="fa-regular fa-folder-open"></i>
+              Project repository coming soon
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">PROJECT 02</span>
+            <h3>Business Intelligence & Power BI</h3>
+            <p>
+              Interactive dashboards, analytical measures,
+              KPIs and data storytelling.
+            </p>
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Excel</span>
+            <div class="project-status">
+              <i class="fa-regular fa-folder-open"></i>
+              Project repository coming soon
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">PROJECT 03</span>
+            <h3>Data Automation & Optimization</h3>
+            <p>
+              Demonstrating ways to streamline repetitive
+              data-processing tasks and improve efficiency.
+            </p>
+            <span class="tag">Excel</span>
+            <span class="tag">Power Query</span>
+            <span class="tag">VBA</span>
+            <div class="project-status">
+              <i class="fa-regular fa-folder-open"></i>
+              Project repository coming soon
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">PROJECT 04</span>
+            <h3>Digital Data Collection & Quality</h3>
+            <p>
+              Questionnaire design, data collection workflows,
+              validation and data quality.
+            </p>
+            <span class="tag">KoboToolbox</span>
+            <span class="tag">XLSForm</span>
+            <span class="tag">Data Quality</span>
+            <div class="project-status">
+              <i class="fa-regular fa-folder-open"></i>
+              Project repository coming soon
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">Academic Background</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+          <h3>Bachelor of Science in Management Information Systems</h3>
+          <p>
+            American University of Science and Technology (AUST)
+            · Beirut, Lebanon
+          </p>
+          <p>2015 – 2020 · Graduated with Honours</p>
+          <p>Dean's Distinguished List</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+
+        <span class="section-label">Get in Touch</span>
+        <h2>Let's Connect</h2>
+
+        <p>
+          Interested in data analytics, business intelligence,
+          information management and opportunities where
+          technology can make a meaningful difference?
+          I'd be happy to connect.
+        </p>
+
+        <a href="mailto:hamidadribika@gmail.com" class="button">
+          <i class="fa-solid fa-envelope"></i>
+          Contact Me
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Hamida Dribika. All rights reserved.</p>
+    <p>Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+  </script>
+
+</body>
+</html>
