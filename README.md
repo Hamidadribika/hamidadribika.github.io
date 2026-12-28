@@ -64,20 +64,26 @@ My work focuses on transforming raw data into reliable, structured and decision-
 
 ---
 
-## 📊 Featured Projects
+## 📊 Projects & Practical Work
 
-I use public and synthetic datasets to demonstrate my analytical skills while respecting the confidentiality of professional data.
+I am currently developing practical projects using public and synthetic datasets to demonstrate my technical skills, analytical thinking, and problem-solving capabilities while respecting the confidentiality of professional data.
+
+My portfolio projects will cover the following areas:
 
 ### 01. SQL & Data Analysis
 
-**Focus:** Data exploration, querying, data cleaning and analytical insights.
+**Focus:** Data exploration, querying and extracting meaningful insights from structured datasets.
 
-- Explore structured datasets.
+- Explore and analyze structured datasets.
 - Write SQL queries to answer analytical questions.
-- Identify trends and patterns.
-- Communicate findings through concise reports.
+- Identify trends, patterns and relationships.
+- Present findings through analytical reports.
 
-**Tools:** `SQL` `PostgreSQL`
+**Tools:** `SQL` `PostgreSQL` `Data Analysis`
+
+**Status:** 🕒 Coming Soon
+
+---
 
 ### 02. Business Intelligence & Power BI
 
@@ -88,28 +94,71 @@ I use public and synthetic datasets to demonstrate my analytical skills while re
 - Identify performance trends and patterns.
 - Present insights to support decision-making.
 
-**Tools:** `Power BI` `DAX` `Excel`
+**Tools:** `Power BI` `DAX` `Data Visualization`
 
-### 03. Data Automation & Process Improvement
+**Status:** 🕒 Coming Soon
 
-**Focus:** Improving repetitive data workflows.
+---
 
-- Explore opportunities to automate routine tasks.
-- Develop reusable data processing workflows.
-- Improve consistency and reduce manual effort.
+### 03. Excel & Power Query
 
-**Tools:** `Excel` `Power Query` `VBA` `Python`
+**Focus:** Data cleaning, transformation and preparation.
 
-### 04. Data Collection & Quality Assurance
+- Import and transform raw datasets.
+- Clean and standardize data using Power Query.
+- Apply data transformation techniques.
+- Prepare structured datasets for analysis and reporting.
 
-**Focus:** Digital data collection and data quality.
+**Tools:** `Excel` `Power Query` `Data Transformation`
 
-- Design and manage structured questionnaires.
+**Status:** 🕒 Coming Soon
+
+---
+
+### 04. Python for Data Analysis
+
+**Focus:** Data exploration, analysis and visualization.
+
+- Explore datasets using Python.
+- Perform data cleaning and preparation.
+- Identify patterns and analytical insights.
+- Communicate findings through visualizations.
+
+**Tools:** `Python` `Pandas` `Data Visualization`
+
+**Status:** 🕒 Coming Soon
+
+---
+
+### 05. Data Collection & Quality Assurance
+
+**Focus:** Digital data collection and data quality management.
+
+- Design structured digital questionnaires.
 - Work with XLSForms and KoboToolbox.
-- Apply validation and data quality checks.
+- Apply data validation and quality checks.
 - Improve data consistency and reliability.
 
 **Tools:** `KoboToolbox` `XLSForm` `Excel`
+
+**Status:** 🕒 Coming Soon
+
+---
+
+### 06. Workflow Automation & Process Improvement
+
+**Focus:** Streamlining repetitive tasks and improving operational efficiency.
+
+- Identify opportunities for workflow automation.
+- Develop reusable data-processing workflows.
+- Reduce repetitive manual tasks.
+- Improve consistency and efficiency.
+
+**Tools:** `Excel` `VBA` `Power Query` `Python`
+
+**Status:** 🕒 Coming Soon
+
+---
 
 *Detailed project repositories and demonstrations will be added as each portfolio project is published.*
 
