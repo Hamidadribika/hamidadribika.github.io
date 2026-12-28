@@ -60,7 +60,6 @@ My work focuses on transforming raw data into reliable, structured and decision-
 | Data Management | Data cleaning, validation, standardization |
 | Data Visualization | Power BI dashboards, reporting |
 | Workflow Improvement | Excel automation, VBA, process optimization |
-| Development | SQL, Python, JavaScript |
 
 ---
 
